@@ -1,7 +1,40 @@
-#Python
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 .venv/
+venv/
+env/
+
+# Model files
 models/*.keras
+
+# Output files
 outputs/*
 !outputs/.gitkeep
+
+# Environment variables
+.env
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
