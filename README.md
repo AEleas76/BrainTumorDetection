@@ -61,6 +61,14 @@ internet connection is needed once. A CPU is enough for this small dataset.
 | No saved model | Model saved; predict CLI and Streamlit app |
 | Accuracy only | Precision/recall/F1, confusion matrix, ROC-AUC |
 
+
+## Dataset and Project Scope
+
+This project uses a small brain MRI image dataset obtained from Kaggle (253 images: 155 tumor-positive and 98 tumor-negative images).
+
+The objective is to demonstrate an end-to-end deep learning workflow using VGG16 transfer learning, including image preprocessing, model training, fine-tuning, evaluation and deployment through a Streamlit interface.
+
+The dataset size and scope are intentionally limited for educational and portfolio purposes. The model has not been clinically validated and is not intended for medical diagnosis or real-world clinical decision-making.
 ## Notes
 
 - The dataset is small (253 images), so the test set is only ~38 images and
